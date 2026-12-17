@@ -34,7 +34,7 @@ export default function CategoryNav() {
   }, [active])
 
   return (
-    <nav className="sticky top-0 z-40 border-b border-[#E5DDD2] bg-[#F5F0E8]/95 backdrop-blur-md">
+    <nav className="sticky top-0 z-40 border-b border-[var(--color-border)] bg-[var(--color-page)]/95 backdrop-blur-md">
       <div
         ref={listRef}
         className="hide-scrollbar row-fade mx-auto flex max-w-6xl snap-x snap-proximity gap-2 overflow-x-auto overscroll-x-contain px-3 py-3"
@@ -43,10 +43,10 @@ export default function CategoryNav() {
           <a
             key={s.id}
             href={`#${s.id}`}
-            className={`flex min-h-[44px] shrink-0 snap-start items-center whitespace-nowrap rounded-full px-4 py-2 text-[15px] font-semibold transition-colors duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C91F26] ${
+            className={`flex min-h-[44px] shrink-0 snap-start items-center whitespace-nowrap rounded-full px-4 py-2 text-[15px] font-semibold transition-colors duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-accent)] ${
               active === s.id
-                ? 'bg-[#C91F26] text-white shadow-[0_3px_10px_rgba(201,31,38,0.2)]'
-                : 'bg-[#FFFFFF]/75 text-[#32190E] hover:bg-white'
+                ? 'bg-[var(--color-accent)] text-white shadow-[0_3px_10px_rgba(201,31,38,0.2)]'
+                : 'bg-[var(--color-card)]/75 text-[var(--color-heading)] hover:bg-[var(--color-card)]'
             }`}
           >
             {t(s.title)}

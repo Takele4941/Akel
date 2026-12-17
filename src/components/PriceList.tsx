@@ -8,15 +8,15 @@ export default function PriceList({ items }: { items: MenuItem[] }) {
       {items.map((item) => (
         <li key={item.name} className="flex items-baseline gap-3">
           <div className="min-w-0">
-            <span className="font-display text-xl font-semibold leading-snug text-[#32190E]">{t(item.name)}</span>
+            <span className="font-display text-xl font-semibold leading-snug text-[var(--color-heading)]">{t(item.name)}</span>
             {item.badge && (
-              <span className="ml-2 whitespace-nowrap text-xs font-semibold text-[#71594A]">
+              <span className="ml-2 whitespace-nowrap text-xs font-semibold text-[var(--color-body)]">
                 {item.badge.emoji} {t(item.badge.label)}
               </span>
             )}
           </div>
-          <span className="mx-1 flex-1 border-b border-dotted border-[#71594A]/50" />
-          <span className="whitespace-nowrap text-lg font-bold text-[#C91F26]">
+          <span className="mx-1 flex-1 border-b border-dotted border-[var(--color-body)]/50" />
+          <span className="whitespace-nowrap text-lg font-bold text-[var(--color-accent)]">
             {item.price} <span className="text-xs font-medium">{t('ETB')}</span>
           </span>
         </li>

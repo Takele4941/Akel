@@ -21,11 +21,11 @@ export default function MenuSection({
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="flex items-end justify-between gap-4">
           <div>
-            <h2 className="font-display mt-1 text-3xl font-semibold tracking-tight text-[#32190E] sm:text-4xl md:text-[2.75rem]">
+            <h2 className="font-display mt-1 text-3xl font-semibold tracking-tight text-[var(--color-heading)] sm:text-4xl md:text-[2.75rem]">
               {t(section.title)}
             </h2>
             {section.note && (
-              <p className="mt-2 text-sm italic text-[#71594A]">({t(section.note)})</p>
+              <p className="mt-2 text-sm italic text-[var(--color-body)]">({t(section.note)})</p>
             )}
           </div>
         </div>

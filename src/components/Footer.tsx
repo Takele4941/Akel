@@ -42,15 +42,15 @@ export default function Footer() {
   const { t } = useLanguage()
   const ref = useReveal<HTMLElement>()
   return (
-    <footer ref={ref} className="reveal bg-[#32190E] text-[#F5F0E8]">
+    <footer ref={ref} className="reveal bg-[var(--color-footer)] text-[var(--color-page)]">
       <div className="mx-auto max-w-5xl px-4 py-12 text-center sm:px-6 sm:py-20">
-        <div className="mx-auto w-fit rounded-full bg-[#F5F0E8]/10 p-3">
+        <div className="mx-auto w-fit rounded-full bg-[var(--color-page)]/10 p-3">
           <Logo size={56} />
         </div>
         <h2 className="font-display mt-6 text-3xl font-semibold sm:text-4xl">
           {t('Thank you for dining with us')}
         </h2>
-        <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-[#F5F0E8]/80">
+        <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-[var(--color-page)]/80">
           {t('Every plate and every cup at Akel Cafe is made with care. We hope to see you again soon — come hungry, leave happy.')}
         </p>
 
@@ -59,14 +59,14 @@ export default function Footer() {
             <a
               key={p}
               href={`tel:${p.replace(/\s/g, '')}`}
-              className="flex min-h-[48px] items-center justify-center gap-2.5 rounded-full border border-[#F5F0E8]/30 px-5 py-3 text-sm font-semibold transition-colors hover:border-[#C91F26] hover:bg-[#C91F26]"
+              className="flex min-h-[48px] items-center justify-center gap-2.5 rounded-full border border-[var(--color-page)]/30 px-5 py-3 text-sm font-semibold transition-colors hover:border-[var(--color-accent)] hover:bg-[var(--color-accent)]"
             >
               <PhoneIcon /> {p}
             </a>
           ))}
           <a
             href={`mailto:${CONTACTS.email}`}
-            className="flex min-h-[48px] items-center justify-center gap-2.5 rounded-full border border-[#F5F0E8]/30 px-5 py-3 text-sm font-semibold transition-colors hover:border-[#C91F26] hover:bg-[#C91F26]"
+            className="flex min-h-[48px] items-center justify-center gap-2.5 rounded-full border border-[var(--color-page)]/30 px-5 py-3 text-sm font-semibold transition-colors hover:border-[var(--color-accent)] hover:bg-[var(--color-accent)]"
           >
             <MailIcon /> <span className="min-w-0 break-all">{CONTACTS.email}</span>
           </a>
@@ -76,7 +76,7 @@ export default function Footer() {
             target="_blank"
             rel="noreferrer"
             aria-label={t('Akel Cafe on Instagram')}
-            className="flex min-h-[48px] items-center justify-center gap-2.5 rounded-full border border-[#F5F0E8]/30 px-5 py-3 text-sm font-semibold transition-colors hover:border-[#C91F26] hover:bg-[#C91F26]"
+            className="flex min-h-[48px] items-center justify-center gap-2.5 rounded-full border border-[var(--color-page)]/30 px-5 py-3 text-sm font-semibold transition-colors hover:border-[var(--color-accent)] hover:bg-[var(--color-accent)]"
           >
             <InstagramIcon /> {t('Instagram')}
           </a>
@@ -86,13 +86,13 @@ export default function Footer() {
             target="_blank"
             rel="noreferrer"
             aria-label={t('Akel Cafe on TikTok')}
-            className="flex min-h-[48px] items-center justify-center gap-2.5 rounded-full border border-[#F5F0E8]/30 px-5 py-3 text-sm font-semibold transition-colors hover:border-[#C91F26] hover:bg-[#C91F26]"
+            className="flex min-h-[48px] items-center justify-center gap-2.5 rounded-full border border-[var(--color-page)]/30 px-5 py-3 text-sm font-semibold transition-colors hover:border-[var(--color-accent)] hover:bg-[var(--color-accent)]"
           >
             <TiktokIcon /> {t('TikTok')}
           </a>
         </div>
 
-        <p className="mt-12 border-t border-[#F5F0E8]/20 pt-6 text-xs text-[#F5F0E8]/70">
+        <p className="mt-12 border-t border-[var(--color-page)]/20 pt-6 text-xs text-[var(--color-page)]/70">
           {t('All listed prices include 15% VAT · Akel Cafe')}
         </p>
       </div>

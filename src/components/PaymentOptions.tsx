@@ -80,21 +80,21 @@ export default function PaymentOptions() {
   return (
     <section className="py-7 sm:py-10">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <h2 className="font-display text-3xl font-semibold tracking-tight text-[#32190E] sm:text-4xl md:text-[2.75rem]">
+        <h2 className="font-display text-3xl font-semibold tracking-tight text-[var(--color-heading)] sm:text-4xl md:text-[2.75rem]">
           {t('Payment Options')}
         </h2>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 sm:gap-5">
           {PAYMENT_DETAILS.map((method) => (
             <div
               key={method.name}
-              className="rounded-3xl bg-white p-4 shadow-[0_3px_14px_rgba(50,25,14,0.08)] sm:p-6"
+              className="rounded-3xl bg-[var(--color-card)] p-4 shadow-[0_3px_14px_rgba(50,25,14,0.08)] sm:p-6"
             >
-              <h3 className="font-display flex min-w-0 items-center gap-3 text-xl font-semibold text-[#32190E]">
+              <h3 className="font-display flex min-w-0 items-center gap-3 text-xl font-semibold text-[var(--color-heading)]">
                 <img src={method.image} alt="" className="h-10 w-10 shrink-0 object-contain" />
                 <span className="min-w-0 break-words">{t(method.name)}</span>
               </h3>
-              <p className="mt-3 text-sm text-[#71594A]">
-                {t('Account name')}: <span className="font-semibold text-[#32190E]">Takele Yirgu</span>
+              <p className="mt-3 text-sm text-[var(--color-body)]">
+                {t('Account name')}: <span className="font-semibold text-[var(--color-heading)]">Takele Yirgu</span>
               </p>
               <ul className="mt-4 space-y-3">
                 {method.numbers.map((number) => (
@@ -104,14 +104,14 @@ export default function PaymentOptions() {
                       <button
                         type="button"
                         onClick={() => void copyNumber(number)}
-                        className="min-h-11 rounded-full bg-[#C91F26] px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-[#C91F26]/90"
+                        className="min-h-11 rounded-full bg-[var(--color-accent)] px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-[var(--color-accent)]/90"
                         aria-label={`${t('Copy')} ${number}`}
                       >
                         {copyState[number] === 'Copied' ? t('Copied') : t('Copy')}
                       </button>
                     </div>
                     {copyState[number] && copyState[number] !== 'Copied' && (
-                      <p role="status" className="mt-2 text-sm text-[#C91F26]">
+                      <p role="status" className="mt-2 text-sm text-[var(--color-accent)]">
                         {t(copyState[number])}
                       </p>
                     )}

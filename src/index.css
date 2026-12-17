@@ -11,6 +11,9 @@
     --color-accent: #c91f26;
     --color-card: #ffffff;
     --color-border: #e5ddd2;
+    --color-footer: #32190e;
+    --font-family: 'Inter', -apple-system, 'Segoe UI', sans-serif;
+    --display-font-family: 'Playfair Display', Georgia, serif;
 
     --background: 39 33% 94%;
     --foreground: 17 57% 13%;
@@ -34,6 +37,39 @@
     --radius: 1rem;
   }
 
+  :root[data-theme='garden'] {
+    --color-page: #f1f4ea;
+    --color-image: #b7d1b7;
+    --color-heading: #20362b;
+    --color-body: #526b5d;
+    --color-accent: #39745a;
+    --color-card: #ffffff;
+    --color-border: #d8e2d3;
+    --color-footer: #20362b;
+  }
+
+  :root[data-theme='berry'] {
+    --color-page: #faf0ee;
+    --color-image: #f0c1b5;
+    --color-heading: #4a222b;
+    --color-body: #76535a;
+    --color-accent: #ad3f50;
+    --color-card: #fffdfc;
+    --color-border: #ead7d5;
+    --color-footer: #4a222b;
+  }
+
+  :root[data-theme='evening'] {
+    --color-page: #202a27;
+    --color-image: #45534c;
+    --color-heading: #f5f0e8;
+    --color-body: #c8c5b9;
+    --color-accent: #a85a24;
+    --color-card: #303936;
+    --color-border: #49544f;
+    --color-footer: #111916;
+  }
+
   html {
     scroll-behavior: smooth;
   }
@@ -41,13 +77,13 @@
   body {
     background-color: var(--color-page);
     color: var(--color-heading);
-    font-family: 'Inter', -apple-system, 'Segoe UI', sans-serif;
+    font-family: var(--font-family), sans-serif;
     -webkit-font-smoothing: antialiased;
     overflow-x: hidden;
   }
 
   .font-display {
-    font-family: 'Playfair Display', Georgia, serif;
+    font-family: var(--display-font-family);
   }
 
   :focus-visible {
