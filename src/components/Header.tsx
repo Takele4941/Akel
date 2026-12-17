@@ -9,6 +9,9 @@ const themes = [
   { id: 'garden', label: 'Garden cafe', colors: ['#F1F4EA', '#20362B', '#39745A'] },
   { id: 'berry', label: 'Berry brunch', colors: ['#FAF0EE', '#4A222B', '#AD3F50'] },
   { id: 'evening', label: 'Evening lounge', colors: ['#202A27', '#F5F0E8', '#A85A24'] },
+  { id: 'palette-one', label: 'Palette one', colors: ['#F4FAFF', '#270404', '#FF0000', '#FFB000'] },
+  { id: 'palette-two', label: 'Palette two', colors: ['#FFF5EB', '#200901', '#EC3D08', '#FFBEAA'] },
+  { id: 'palette-three', label: 'Palette three', colors: ['#F1FFEF', '#0C2201', '#0A472E', '#A8B324'] },
 ] as const
 
 const fontFamilies = [
@@ -89,7 +92,7 @@ export default function Header() {
               <SlidersHorizontal aria-hidden="true" size={18} />
             </button>
           </PopoverTrigger>
-          <PopoverContent align="end" className="w-72 border-[var(--color-border)] bg-[var(--color-card)] text-[var(--color-heading)]">
+          <PopoverContent align="end" className="max-h-[80vh] w-72 overflow-y-auto border-[var(--color-border)] bg-[var(--color-card)] text-[var(--color-heading)]">
             <div className="space-y-5">
               <section>
                 <div className="mb-2 flex items-center justify-between">

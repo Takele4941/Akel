@@ -70,6 +70,39 @@
     --color-footer: #111916;
   }
 
+  :root[data-theme='palette-one'] {
+    --color-page: #f4faff;
+    --color-image: #ffb000;
+    --color-heading: #270404;
+    --color-body: #5c322d;
+    --color-accent: #ff0000;
+    --color-card: #ffffff;
+    --color-border: #ead9d7;
+    --color-footer: #270404;
+  }
+
+  :root[data-theme='palette-two'] {
+    --color-page: #fff5eb;
+    --color-image: #ffbeaa;
+    --color-heading: #200901;
+    --color-body: #72554d;
+    --color-accent: #ec3d08;
+    --color-card: #ffffff;
+    --color-border: #f0d9ce;
+    --color-footer: #200901;
+  }
+
+  :root[data-theme='palette-three'] {
+    --color-page: #f1ffef;
+    --color-image: #a8b324;
+    --color-heading: #0c2201;
+    --color-body: #355a45;
+    --color-accent: #0a472e;
+    --color-card: #ffffff;
+    --color-border: #d3e2ce;
+    --color-footer: #0c2201;
+  }
+
   html {
     scroll-behavior: smooth;
   }
